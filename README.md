@@ -12,10 +12,10 @@ Profissional de logistica em transicao para analise de dados. Experiencia operac
 
 | Projeto | Descricao | Tecnologias |
 |---|---|---|
-| [ecommerce-analysis](https://github.com/bookingperezjose-ai/ecommerce-analysis) | Pipeline completo de analise de e-commerce com dashboard web interativo | Python, Excel, HTML |
-| [analisis-gastos-python](https://github.com/bookingperezjose-ai/analisis-gastos-python) | Automacao de analise de gastos: 6 meses de transacoes bancarias, classificacao e pipeline | Python |
-| [dashboard-rh-sql](https://github.com/bookingperezjose-ai/dashboard-rh-sql) | Dashboard de RH integrando SQL, Python e Excel | SQL, Python, Excel |
-| [sentiment-analysis-nlp](https://github.com/bookingperezjose-ai/sentiment-analysis-nlp) | Analise de sentimento em reviews de produtos com NLP | Python, TextBlob |
+| [ecommerce-analysis](https://github.com/jrperezgomez/ecommerce-analysis) | Pipeline completo de analise de e-commerce com dashboard web interativo | Python, Excel, HTML |
+| [analisis-gastos-python](https://github.com/jrperezgomez/analisis-gastos-python) | Automacao de analise de gastos: 6 meses de transacoes bancarias, classificacao e pipeline | Python |
+| [dashboard-rh-sql](https://github.com/jrperezgomez/dashboard-rh-sql) | Dashboard de RH integrando SQL, Python e Excel | SQL, Python, Excel |
+| [sentiment-analysis-nlp](https://github.com/jrperezgomez/sentiment-analysis-nlp) | Analise de sentimento em reviews de produtos com NLP | Python, TextBlob |
 
 ## Contato
 
